@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <MusicManagerSearch.LoadingLabel>Extending Music Manager with Search</MusicManagerSearch.LoadingLabel>
+    <MusicManagerSearch.Placeholder>Search songs...</MusicManagerSearch.Placeholder>
+    <MusicManagerSearch.Clear>Clear search</MusicManagerSearch.Clear>
+</LanguageData>
